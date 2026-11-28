@@ -1,0 +1,251 @@
+Document_ID,Document_Type,Sender,Recipient,Date,Confidentiality,Keywords,File_Size_KB,Case_Related,Privilege_Flag,Classification
+DOC-0001,Court Filing,kavya.hayes@court-clerk.example,hannah.grant@veritas-counsel.example,2025-10-05,Medium,"subpoena, docket, injunction",2063,true,false,Relevant
+DOC-0002,Financial Record,arjun.patel79@veritas-counsel.example,maya.foster@veritas-counsel.example,2024-10-06,Medium,"payroll, disbursement, statement",447,true,false,Relevant
+DOC-0003,Court Filing,sophia.chen96@apex-holdings.example,david.kapoor@lexcorp-synth.example,2026-10-21,High,"docket, jurisdiction, subpoena",4883,true,false,Relevant
+DOC-0004,Evidence,sophia.sterling54@apex-holdings.example,sophia.mercer@audit-group.example,2023-12-11,Low,"exhibit, record, verification",909,true,false,Relevant
+DOC-0005,Court Filing,claire.menon@pacific-partners.example,karthik.sterling@pacific-partners.example,2025-07-23,Low,"deposition, defendant, stipulation",3970,true,false,Relevant
+DOC-0006,Evidence,maya.kulkarni@apex-holdings.example,lucas.morgan@court-clerk.example,2025-05-24,High,"verification, chain-of-custody, transcript",3570,true,false,Relevant
+DOC-0007,Email,claire.sinha@lexcorp-synth.example,david.sterling@meridian-legal.example,2024-05-23,High,"compliance, counsel, escalation",1853,false,false,Not Relevant
+DOC-0008,Financial Record,daniel.kapoor@meridian-legal.example,meera.nair22@pacific-partners.example,2026-11-09,Low,"ledger, disbursement, invoice",4531,true,false,Relevant
+DOC-0009,Email,arjun.sterling@court-clerk.example,elena.mercer@audit-group.example,2025-02-12,Medium,"negotiation, privileged, compliance",2144,true,true,Not Relevant
+DOC-0010,Email,nikhil.reddy@apex-holdings.example,divya.menon@audit-group.example,2024-03-24,Low,"follow-up, draft, negotiation",3561,true,false,Relevant
+DOC-0011,Court Filing,karthik.mercer@veritas-counsel.example,aditya.vance@compliance-office.example,2026-10-28,Low,"motion, injunction, subpoena",694,true,false,Relevant
+DOC-0012,Email,arjun.brooks@apex-holdings.example,meera.desai@lexcorp-synth.example,2025-05-18,Medium,"escalation, follow-up, compliance",2234,true,false,Relevant
+DOC-0013,Legal Notice,lucas.hayes75@veritas-counsel.example,ananya.chen@audit-group.example,2026-11-10,Medium,"compliance, cure-period, infringement",3576,false,false,Relevant
+DOC-0014,Court Filing,priya.chen11@pacific-partners.example,marcus.patel@veritas-counsel.example,2026-05-29,High,"deposition, stipulation, docket",1784,true,false,Relevant
+DOC-0015,Contract,nikhil.brooks@apex-holdings.example,vikram.brooks@compliance-office.example,2025-06-14,Low,"arbitration, termination, covenant",2721,true,false,Relevant
+DOC-0016,Financial Record,maya.kapoor95@apex-holdings.example,thomas.vance96@compliance-office.example,2024-01-01,Low,"valuation, ledger, audit",2206,true,false,Relevant
+DOC-0017,Financial Record,rohan.bennett@court-clerk.example,vikram.verma54@court-clerk.example,2026-05-11,Medium,"invoice, statement, disbursement",1903,true,false,Relevant
+DOC-0018,Court Filing,vikram.hayes@veritas-counsel.example,elena.vance33@veritas-counsel.example,2025-11-09,High,"motion, plaintiff, defendant",972,true,false,Relevant
+DOC-0019,Court Filing,thomas.brooks17@apex-holdings.example,daniel.morgan84@audit-group.example,2024-05-20,Low,"docket, subpoena, defendant",4604,true,false,Relevant
+DOC-0020,Financial Record,elena.choudhary@lexcorp-synth.example,priya.choudhary@apex-holdings.example,2025-02-25,Medium,"ledger, invoice, payroll",4800,true,false,Relevant
+DOC-0021,Email,karthik.morgan@veritas-counsel.example,arjun.choudhary77@audit-group.example,2024-11-18,High,"compliance, review, settlement",783,true,false,Relevant
+DOC-0022,Evidence,sophia.brooks@veritas-counsel.example,priya.rao@court-clerk.example,2025-05-22,Low,"verification, chain-of-custody, transcript",264,true,false,Relevant
+DOC-0023,Email,rohan.chen20@compliance-office.example,maya.reddy@apex-holdings.example,2026-02-08,High,"negotiation, counsel, draft",1490,true,false,Relevant
+DOC-0024,Legal Notice,karthik.sterling@apex-holdings.example,sophia.choudhary@pacific-partners.example,2024-02-26,Medium,"remedy, statutory, compliance",4470,true,false,Relevant
+DOC-0025,Contract,rachel.desai@meridian-legal.example,arjun.chen88@meridian-legal.example,2026-09-07,High,"breach, non-disclosure, amendment",2931,true,false,Relevant
+DOC-0026,Email,maya.bose@meridian-legal.example,thomas.sinha@veritas-counsel.example,2026-09-16,High,"settlement, compliance, privileged",2510,true,false,Relevant
+DOC-0027,Court Filing,aditya.iyer@compliance-office.example,nikhil.patel@audit-group.example,2026-09-11,High,"jurisdiction, subpoena, plaintiff",1113,true,false,Relevant
+DOC-0028,Evidence,meera.choudhary@meridian-legal.example,rohan.morgan@audit-group.example,2026-05-04,Medium,"witness, timestamp, artifact",2216,true,false,Relevant
+DOC-0029,Financial Record,hannah.choudhary45@audit-group.example,maya.foster75@apex-holdings.example,2025-12-25,Low,"valuation, ledger, damages",4542,true,false,Relevant
+DOC-0030,Legal Notice,meera.desai@veritas-counsel.example,rachel.sterling47@audit-group.example,2026-10-21,Low,"statutory, compliance, citation",3696,true,false,Relevant
+DOC-0031,Contract,siddharth.kulkarni84@audit-group.example,maya.chen@meridian-legal.example,2026-10-06,Low,"breach, liability, warranty",2722,false,false,Not Relevant
+DOC-0032,Financial Record,priya.verma@lexcorp-synth.example,karthik.sinha95@meridian-legal.example,2024-12-11,Low,"damages, statement, ledger",267,true,false,Relevant
+DOC-0033,Email,priya.verma35@meridian-legal.example,meera.bennett@pacific-partners.example,2026-01-12,High,"draft, privileged, settlement",4666,true,true,Not Relevant
+DOC-0034,Court Filing,aditya.iyer@court-clerk.example,siddharth.sterling95@lexcorp-synth.example,2024-09-19,Low,"docket, injunction, defendant",1035,true,false,Relevant
+DOC-0035,Contract,thomas.verma@lexcorp-synth.example,karthik.kulkarni48@compliance-office.example,2026-10-10,Medium,"breach, consideration, termination",382,true,false,Relevant
+DOC-0036,Legal Notice,david.bose62@court-clerk.example,elena.kapoor57@compliance-office.example,2025-09-10,Medium,"infringement, citation, cease-and-desist",734,true,false,Relevant
+DOC-0037,Evidence,divya.hayes@compliance-office.example,elena.kapoor92@veritas-counsel.example,2024-10-01,High,"verification, chain-of-custody, artifact",613,true,false,Relevant
+DOC-0038,Legal Notice,siddharth.sinha42@lexcorp-synth.example,vikram.foster@meridian-legal.example,2024-06-28,Medium,"compliance, cease-and-desist, cure-period",1522,true,false,Relevant
+DOC-0039,Contract,priya.sterling67@meridian-legal.example,divya.chen23@lexcorp-synth.example,2024-02-13,Medium,"amendment, liability, arbitration",4260,false,false,Not Relevant
+DOC-0040,Evidence,divya.kapoor@compliance-office.example,siddharth.sterling14@meridian-legal.example,2024-06-17,Medium,"corroboration, verification, record",4560,true,false,Relevant
+DOC-0041,Contract,divya.morgan22@apex-holdings.example,arjun.kulkarni@veritas-counsel.example,2025-10-25,Medium,"arbitration, warranty, non-disclosure",1694,true,false,Relevant
+DOC-0042,Evidence,meera.verma@meridian-legal.example,daniel.bose@apex-holdings.example,2025-07-07,Medium,"exhibit, timestamp, record",1980,true,false,Relevant
+DOC-0043,Legal Notice,maya.brooks@audit-group.example,rachel.brooks@court-clerk.example,2024-08-02,High,"citation, compliance, demand",4146,false,false,Relevant
+DOC-0044,Email,aditya.menon46@meridian-legal.example,shreya.rao28@apex-holdings.example,2025-02-12,Medium,"compliance, escalation, counsel",1976,true,false,Relevant
+DOC-0045,Contract,vikram.kulkarni@compliance-office.example,meera.brooks@court-clerk.example,2024-07-22,High,"non-disclosure, indemnity, consideration",1992,true,false,Relevant
+DOC-0046,Contract,marcus.patel@court-clerk.example,claire.mercer@apex-holdings.example,2024-12-12,High,"amendment, covenant, breach",4586,true,false,Relevant
+DOC-0047,Contract,lucas.bose@audit-group.example,siddharth.sinha@audit-group.example,2025-07-29,High,"consideration, warranty, non-disclosure",3652,true,false,Relevant
+DOC-0048,Court Filing,shreya.verma@audit-group.example,claire.hayes@court-clerk.example,2025-10-06,Medium,"deposition, subpoena, docket",3399,true,false,Relevant
+DOC-0049,Email,elena.choudhary@apex-holdings.example,sophia.rao60@audit-group.example,2025-07-17,Low,"compliance, negotiation, follow-up",1231,false,false,Not Relevant
+DOC-0050,Legal Notice,karthik.bose@court-clerk.example,kavya.vance19@meridian-legal.example,2024-03-30,Medium,"default, citation, infringement",1123,true,false,Relevant
+DOC-0051,Court Filing,daniel.patel84@pacific-partners.example,maya.morgan@apex-holdings.example,2024-01-09,Medium,"injunction, docket, affidavit",356,true,false,Relevant
+DOC-0052,Legal Notice,nikhil.chen71@audit-group.example,david.sharma46@court-clerk.example,2025-07-11,High,"default, cease-and-desist, demand",2633,true,false,Relevant
+DOC-0053,Contract,rohan.nair@pacific-partners.example,maya.chen@veritas-counsel.example,2024-08-16,Medium,"termination, breach, covenant",4699,true,false,Relevant
+DOC-0054,Evidence,karthik.desai@court-clerk.example,claire.patel@pacific-partners.example,2024-06-25,Medium,"corroboration, verification, record",967,true,false,Relevant
+DOC-0055,Contract,rohan.sinha@compliance-office.example,nikhil.hayes35@court-clerk.example,2025-10-01,High,"consideration, liability, non-disclosure",1239,true,false,Relevant
+DOC-0056,Financial Record,hannah.patel@pacific-partners.example,ananya.kulkarni73@apex-holdings.example,2024-01-24,High,"statement, disbursement, ledger",862,false,false,Not Relevant
+DOC-0057,Court Filing,siddharth.foster@audit-group.example,marcus.patel89@court-clerk.example,2025-10-08,Low,"motion, docket, subpoena",375,true,false,Relevant
+DOC-0058,Legal Notice,kavya.grant@pacific-partners.example,siddharth.grant90@meridian-legal.example,2025-11-12,Low,"default, demand, statutory",1487,true,false,Relevant
+DOC-0059,Court Filing,aditya.reddy63@lexcorp-synth.example,shreya.verma71@pacific-partners.example,2025-01-08,Low,"injunction, subpoena, jurisdiction",1307,true,false,Relevant
+DOC-0060,Court Filing,meera.hayes@meridian-legal.example,ananya.verma74@compliance-office.example,2025-03-31,High,"docket, motion, stipulation",3854,true,false,Relevant
+DOC-0061,Evidence,vikram.verma@audit-group.example,siddharth.grant@audit-group.example,2025-11-03,Medium,"artifact, exhibit, forensic",4645,true,false,Relevant
+DOC-0062,Email,daniel.bennett@veritas-counsel.example,rohan.sterling@apex-holdings.example,2026-09-25,High,"draft, counsel, review",4678,false,false,Not Relevant
+DOC-0063,Evidence,rachel.iyer@meridian-legal.example,rachel.patel@veritas-counsel.example,2025-10-22,High,"corroboration, exhibit, verification",1217,true,false,Relevant
+DOC-0064,Evidence,vikram.iyer60@pacific-partners.example,arjun.menon@audit-group.example,2024-07-28,Medium,"verification, forensic, witness",3803,true,false,Relevant
+DOC-0065,Evidence,rohan.chen@audit-group.example,hannah.verma@lexcorp-synth.example,2026-10-15,High,"chain-of-custody, timestamp, record",1400,true,false,Relevant
+DOC-0066,Financial Record,sophia.kapoor@meridian-legal.example,rachel.desai@compliance-office.example,2024-07-06,Medium,"invoice, valuation, disbursement",4925,true,false,Relevant
+DOC-0067,Evidence,karthik.foster@audit-group.example,marcus.reddy@veritas-counsel.example,2026-01-27,Medium,"record, exhibit, timestamp",1624,true,false,Relevant
+DOC-0068,Evidence,shreya.sinha50@pacific-partners.example,siddharth.bennett@meridian-legal.example,2026-01-24,Low,"witness, artifact, corroboration",684,true,false,Relevant
+DOC-0069,Evidence,divya.brooks17@apex-holdings.example,maya.sterling64@veritas-counsel.example,2026-03-06,Medium,"record, witness, transcript",3360,true,false,Relevant
+DOC-0070,Financial Record,thomas.grant@veritas-counsel.example,marcus.kapoor64@lexcorp-synth.example,2026-01-26,Low,"audit, invoice, statement",4367,false,false,Not Relevant
+DOC-0071,Contract,rohan.sharma@apex-holdings.example,kavya.grant@audit-group.example,2024-12-22,High,"arbitration, covenant, liability",1025,true,false,Relevant
+DOC-0072,Evidence,sophia.morgan44@apex-holdings.example,hannah.bennett@meridian-legal.example,2024-07-09,Low,"transcript, corroboration, witness",1893,true,false,Relevant
+DOC-0073,Legal Notice,shreya.sharma@lexcorp-synth.example,elena.vance@pacific-partners.example,2026-02-16,High,"default, cure-period, violation",3454,true,false,Relevant
+DOC-0074,Court Filing,priya.sinha@lexcorp-synth.example,elena.foster@pacific-partners.example,2024-01-20,Low,"deposition, docket, affidavit",1767,true,false,Relevant
+DOC-0075,Contract,karthik.verma@pacific-partners.example,meera.choudhary@pacific-partners.example,2025-03-18,Medium,"termination, liability, arbitration",1399,false,false,Not Relevant
+DOC-0076,Contract,hannah.sterling@court-clerk.example,aditya.iyer@lexcorp-synth.example,2024-05-08,Low,"termination, consideration, warranty",1609,true,false,Relevant
+DOC-0077,Legal Notice,priya.grant@compliance-office.example,david.sharma@court-clerk.example,2026-02-05,Low,"remedy, compliance, statutory",2198,false,false,Relevant
+DOC-0078,Email,david.choudhary@meridian-legal.example,meera.sharma@veritas-counsel.example,2024-09-16,Medium,"directive, counsel, review",4451,false,false,Not Relevant
+DOC-0079,Contract,rachel.bennett@lexcorp-synth.example,arjun.hayes@pacific-partners.example,2026-05-02,Medium,"consideration, covenant, indemnity",2048,true,false,Relevant
+DOC-0080,Court Filing,lucas.desai76@apex-holdings.example,sophia.morgan31@lexcorp-synth.example,2025-06-09,High,"affidavit, subpoena, defendant",2074,true,false,Relevant
+DOC-0081,Email,ananya.vance@compliance-office.example,nikhil.kulkarni@apex-holdings.example,2025-12-30,High,"directive, draft, follow-up",2352,true,false,Relevant
+DOC-0082,Court Filing,claire.foster@compliance-office.example,rohan.sterling@compliance-office.example,2023-12-03,Low,"jurisdiction, subpoena, docket",3151,true,false,Relevant
+DOC-0083,Email,maya.morgan@meridian-legal.example,david.verma72@lexcorp-synth.example,2026-06-16,High,"counsel, draft, settlement",1998,false,false,Not Relevant
+DOC-0084,Contract,priya.sinha@audit-group.example,elena.hayes@apex-holdings.example,2024-12-08,Low,"termination, indemnity, liability",1130,true,false,Relevant
+DOC-0085,Legal Notice,ananya.choudhary@compliance-office.example,maya.foster@audit-group.example,2026-08-05,Low,"cure-period, citation, violation",1996,true,false,Relevant
+DOC-0086,Financial Record,hannah.sinha79@meridian-legal.example,siddharth.bose@court-clerk.example,2025-07-19,Low,"audit, invoice, damages",3685,true,false,Relevant
+DOC-0087,Court Filing,ananya.verma@court-clerk.example,vikram.desai@veritas-counsel.example,2023-12-07,Medium,"plaintiff, docket, jurisdiction",2294,true,false,Relevant
+DOC-0088,Legal Notice,hannah.vance@audit-group.example,vikram.menon94@apex-holdings.example,2026-03-20,Low,"infringement, violation, remedy",622,true,false,Relevant
+DOC-0089,Court Filing,arjun.foster83@lexcorp-synth.example,priya.foster89@pacific-partners.example,2024-12-16,High,"injunction, deposition, subpoena",1174,true,false,Relevant
+DOC-0090,Legal Notice,maya.foster@pacific-partners.example,sophia.foster97@pacific-partners.example,2025-05-29,High,"statutory, compliance, violation",268,true,false,Relevant
+DOC-0091,Email,thomas.foster78@apex-holdings.example,vikram.bennett@pacific-partners.example,2024-03-29,High,"settlement, draft, privileged",3376,true,false,Relevant
+DOC-0092,Legal Notice,rohan.chen@apex-holdings.example,thomas.sharma@apex-holdings.example,2026-05-30,High,"cease-and-desist, compliance, default",4076,true,false,Relevant
+DOC-0093,Financial Record,david.patel@lexcorp-synth.example,vikram.kulkarni28@audit-group.example,2024-09-02,Medium,"payroll, disbursement, valuation",4806,true,false,Relevant
+DOC-0094,Email,vikram.sterling62@compliance-office.example,nikhil.morgan11@veritas-counsel.example,2024-08-30,Medium,"privileged, escalation, settlement",3833,true,false,Relevant
+DOC-0095,Legal Notice,claire.iyer@pacific-partners.example,marcus.mercer@meridian-legal.example,2026-01-04,Low,"infringement, compliance, cease-and-desist",1265,true,false,Relevant
+DOC-0096,Legal Notice,claire.foster36@veritas-counsel.example,meera.bennett@audit-group.example,2024-05-12,Low,"remedy, cure-period, default",3600,true,false,Relevant
+DOC-0097,Contract,rachel.desai44@lexcorp-synth.example,siddharth.mercer@apex-holdings.example,2025-09-25,Medium,"amendment, warranty, indemnity",4737,true,false,Relevant
+DOC-0098,Evidence,priya.sharma@veritas-counsel.example,sophia.choudhary@apex-holdings.example,2025-06-20,Medium,"exhibit, record, corroboration",2684,true,false,Relevant
+DOC-0099,Court Filing,aditya.sterling91@audit-group.example,shreya.sterling98@veritas-counsel.example,2024-11-19,High,"injunction, stipulation, affidavit",1617,true,false,Relevant
+DOC-0100,Court Filing,ananya.sharma24@veritas-counsel.example,thomas.reddy@veritas-counsel.example,2026-05-23,Medium,"motion, defendant, jurisdiction",66,true,false,Relevant
+DOC-0101,Evidence,thomas.mercer31@compliance-office.example,karthik.iyer@meridian-legal.example,2024-03-10,Medium,"forensic, record, transcript",4427,true,false,Relevant
+DOC-0102,Court Filing,arjun.brooks65@meridian-legal.example,nikhil.kulkarni24@compliance-office.example,2024-08-26,High,"docket, deposition, plaintiff",2169,true,false,Relevant
+DOC-0103,Evidence,nikhil.chen33@court-clerk.example,hannah.patel21@veritas-counsel.example,2023-12-02,Medium,"chain-of-custody, exhibit, artifact",4294,true,false,Relevant
+DOC-0104,Contract,hannah.patel77@lexcorp-synth.example,karthik.foster15@pacific-partners.example,2024-02-20,High,"arbitration, warranty, breach",791,true,false,Relevant
+DOC-0105,Court Filing,lucas.reddy31@compliance-office.example,rachel.bennett@apex-holdings.example,2025-03-12,High,"plaintiff, deposition, docket",2094,true,false,Relevant
+DOC-0106,Email,lucas.sinha@apex-holdings.example,lucas.menon@meridian-legal.example,2025-05-08,Low,"negotiation, follow-up, directive",2666,true,false,Relevant
+DOC-0107,Court Filing,aditya.bose20@meridian-legal.example,elena.iyer@audit-group.example,2025-03-30,Medium,"docket, deposition, injunction",1415,true,false,Relevant
+DOC-0108,Email,aditya.reddy51@veritas-counsel.example,david.brooks52@compliance-office.example,2025-12-31,Low,"counsel, privileged, review",3045,true,false,Relevant
+DOC-0109,Legal Notice,daniel.verma@veritas-counsel.example,shreya.patel43@compliance-office.example,2024-01-16,High,"infringement, statutory, default",1911,true,false,Relevant
+DOC-0110,Legal Notice,david.hayes@meridian-legal.example,thomas.kapoor@court-clerk.example,2024-12-05,Medium,"compliance, statutory, cure-period",2419,true,false,Relevant
+DOC-0111,Evidence,divya.vance33@court-clerk.example,siddharth.choudhary@apex-holdings.example,2026-06-14,Low,"transcript, corroboration, forensic",1135,true,false,Relevant
+DOC-0112,Contract,sophia.reddy@audit-group.example,ananya.sharma38@compliance-office.example,2025-12-27,Medium,"breach, amendment, liability",2311,true,false,Relevant
+DOC-0113,Contract,nikhil.verma@meridian-legal.example,thomas.verma@compliance-office.example,2026-11-23,Low,"breach, indemnity, consideration",1813,true,false,Relevant
+DOC-0114,Legal Notice,siddharth.bennett@veritas-counsel.example,kavya.menon97@apex-holdings.example,2024-05-25,Low,"demand, cure-period, infringement",4271,true,false,Relevant
+DOC-0115,Contract,rohan.morgan@court-clerk.example,daniel.mercer@lexcorp-synth.example,2026-07-16,High,"indemnity, consideration, termination",3287,true,false,Relevant
+DOC-0116,Contract,marcus.hayes20@pacific-partners.example,daniel.kulkarni86@compliance-office.example,2026-07-23,Low,"amendment, arbitration, non-disclosure",4921,false,false,Not Relevant
+DOC-0117,Court Filing,david.morgan@compliance-office.example,arjun.kulkarni75@pacific-partners.example,2026-10-23,High,"deposition, stipulation, docket",2105,true,false,Relevant
+DOC-0118,Legal Notice,lucas.rao@compliance-office.example,claire.desai@apex-holdings.example,2025-08-30,Medium,"infringement, cure-period, compliance",2935,true,false,Relevant
+DOC-0119,Evidence,ananya.kulkarni@pacific-partners.example,shreya.foster@court-clerk.example,2024-02-12,Low,"witness, exhibit, corroboration",1096,true,false,Relevant
+DOC-0120,Court Filing,rachel.kapoor@veritas-counsel.example,lucas.rao@meridian-legal.example,2024-04-25,Low,"docket, affidavit, subpoena",2619,true,false,Relevant
+DOC-0121,Evidence,david.choudhary83@meridian-legal.example,nikhil.sterling62@compliance-office.example,2023-12-16,Medium,"witness, exhibit, chain-of-custody",780,true,false,Relevant
+DOC-0122,Legal Notice,daniel.desai@veritas-counsel.example,rachel.mercer@compliance-office.example,2025-02-21,Medium,"demand, violation, cease-and-desist",402,true,false,Relevant
+DOC-0123,Email,maya.nair@pacific-partners.example,karthik.choudhary@apex-holdings.example,2024-10-07,Low,"privileged, escalation, draft",1790,true,false,Relevant
+DOC-0124,Court Filing,hannah.bose@lexcorp-synth.example,claire.nair67@pacific-partners.example,2026-04-15,Medium,"motion, defendant, deposition",175,true,false,Relevant
+DOC-0125,Email,priya.choudhary@audit-group.example,david.patel@lexcorp-synth.example,2026-02-17,Medium,"directive, follow-up, escalation",1795,false,true,Not Relevant
+DOC-0126,Court Filing,david.desai41@veritas-counsel.example,maya.verma@apex-holdings.example,2024-03-19,High,"affidavit, stipulation, motion",4699,true,false,Relevant
+DOC-0127,Legal Notice,ananya.grant@lexcorp-synth.example,karthik.nair@lexcorp-synth.example,2024-09-01,Low,"remedy, cure-period, citation",3888,true,false,Relevant
+DOC-0128,Court Filing,hannah.menon@court-clerk.example,david.patel@meridian-legal.example,2025-09-10,High,"deposition, docket, subpoena",96,false,false,Relevant
+DOC-0129,Evidence,shreya.hayes@veritas-counsel.example,nikhil.hayes@veritas-counsel.example,2025-11-29,Low,"corroboration, witness, forensic",2402,true,false,Relevant
+DOC-0130,Email,rachel.mercer@audit-group.example,sophia.vance72@lexcorp-synth.example,2026-10-18,Medium,"compliance, draft, privileged",2601,true,false,Relevant
+DOC-0131,Legal Notice,rachel.hayes@compliance-office.example,karthik.patel@audit-group.example,2026-08-10,Low,"cure-period, statutory, citation",2397,true,false,Relevant
+DOC-0132,Email,kavya.chen@meridian-legal.example,meera.verma22@compliance-office.example,2023-12-01,Low,"privileged, follow-up, draft",2388,true,true,Not Relevant
+DOC-0133,Contract,rohan.hayes@pacific-partners.example,sophia.nair80@veritas-counsel.example,2024-06-29,Medium,"indemnity, amendment, breach",791,true,false,Relevant
+DOC-0134,Contract,nikhil.menon83@pacific-partners.example,aditya.kapoor61@pacific-partners.example,2025-09-12,Low,"breach, amendment, consideration",2110,true,false,Relevant
+DOC-0135,Contract,david.verma@pacific-partners.example,rachel.menon@compliance-office.example,2026-11-01,Low,"non-disclosure, amendment, breach",3577,true,false,Relevant
+DOC-0136,Financial Record,ananya.nair80@meridian-legal.example,sophia.bose@meridian-legal.example,2026-06-07,High,"audit, payroll, damages",579,true,false,Relevant
+DOC-0137,Legal Notice,maya.menon81@meridian-legal.example,lucas.bennett14@meridian-legal.example,2024-05-01,Medium,"remedy, cease-and-desist, infringement",1048,true,false,Relevant
+DOC-0138,Contract,maya.foster@audit-group.example,arjun.brooks@meridian-legal.example,2024-11-25,Medium,"breach, termination, liability",2073,true,false,Relevant
+DOC-0139,Court Filing,david.rao@apex-holdings.example,ananya.vance@apex-holdings.example,2025-05-13,High,"stipulation, plaintiff, docket",3065,true,false,Relevant
+DOC-0140,Financial Record,arjun.nair@court-clerk.example,sophia.sinha@apex-holdings.example,2025-10-13,Low,"disbursement, statement, damages",4876,true,false,Relevant
+DOC-0141,Legal Notice,sophia.nair@meridian-legal.example,claire.iyer@pacific-partners.example,2024-09-12,Medium,"statutory, violation, citation",2368,true,false,Relevant
+DOC-0142,Email,priya.sterling84@lexcorp-synth.example,siddharth.hayes@lexcorp-synth.example,2026-07-23,High,"compliance, follow-up, directive",947,false,true,Not Relevant
+DOC-0143,Financial Record,karthik.kulkarni@court-clerk.example,sophia.foster@lexcorp-synth.example,2025-03-28,Low,"payroll, damages, valuation",3558,true,false,Relevant
+DOC-0144,Contract,vikram.brooks@compliance-office.example,siddharth.verma94@court-clerk.example,2024-05-30,Medium,"termination, arbitration, liability",268,true,false,Relevant
+DOC-0145,Legal Notice,meera.verma@court-clerk.example,arjun.reddy17@apex-holdings.example,2024-03-29,Low,"remedy, cease-and-desist, default",4734,true,false,Relevant
+DOC-0146,Evidence,rachel.morgan55@court-clerk.example,sophia.reddy@pacific-partners.example,2026-02-27,Low,"chain-of-custody, timestamp, artifact",4252,false,false,Relevant
+DOC-0147,Legal Notice,kavya.kapoor@audit-group.example,divya.nair@veritas-counsel.example,2025-04-02,Medium,"cease-and-desist, cure-period, compliance",3103,true,false,Relevant
+DOC-0148,Legal Notice,vikram.nair@audit-group.example,sophia.kapoor@court-clerk.example,2025-02-18,High,"default, remedy, violation",1670,true,false,Relevant
+DOC-0149,Court Filing,shreya.patel36@audit-group.example,lucas.mercer83@apex-holdings.example,2025-08-10,High,"jurisdiction, defendant, deposition",2923,true,false,Relevant
+DOC-0150,Contract,daniel.bennett@apex-holdings.example,aditya.menon32@apex-holdings.example,2025-10-26,Medium,"arbitration, breach, indemnity",4723,true,false,Relevant
+DOC-0151,Legal Notice,meera.menon62@compliance-office.example,nikhil.vance@audit-group.example,2026-10-26,High,"compliance, statutory, citation",4331,true,false,Relevant
+DOC-0152,Legal Notice,vikram.choudhary22@compliance-office.example,maya.menon56@pacific-partners.example,2024-05-08,Low,"compliance, cease-and-desist, default",3719,true,false,Relevant
+DOC-0153,Evidence,david.bose@compliance-office.example,sophia.hayes@compliance-office.example,2026-08-13,High,"forensic, verification, timestamp",1428,true,false,Relevant
+DOC-0154,Email,shreya.menon69@meridian-legal.example,thomas.kapoor@pacific-partners.example,2024-07-16,High,"compliance, draft, directive",2222,false,false,Not Relevant
+DOC-0155,Contract,shreya.bose78@pacific-partners.example,thomas.choudhary35@audit-group.example,2025-01-24,Medium,"covenant, non-disclosure, arbitration",2774,true,false,Relevant
+DOC-0156,Contract,karthik.sharma@apex-holdings.example,thomas.bose20@apex-holdings.example,2025-08-14,High,"covenant, consideration, termination",1353,false,false,Not Relevant
+DOC-0157,Contract,lucas.rao@court-clerk.example,david.mercer27@pacific-partners.example,2026-07-07,Low,"arbitration, amendment, breach",4969,true,false,Relevant
+DOC-0158,Financial Record,aditya.iyer84@pacific-partners.example,thomas.vance60@veritas-counsel.example,2023-12-18,High,"audit, statement, reconciliation",419,true,false,Relevant
+DOC-0159,Email,priya.vance92@pacific-partners.example,hannah.grant45@veritas-counsel.example,2024-12-21,Low,"escalation, draft, settlement",378,true,false,Relevant
+DOC-0160,Evidence,divya.hayes@lexcorp-synth.example,priya.bennett@meridian-legal.example,2026-01-02,Low,"witness, timestamp, forensic",296,true,false,Relevant
+DOC-0161,Legal Notice,marcus.hayes@audit-group.example,kavya.brooks97@pacific-partners.example,2025-09-04,Low,"compliance, violation, remedy",4979,true,false,Relevant
+DOC-0162,Contract,aditya.sinha96@veritas-counsel.example,elena.reddy97@lexcorp-synth.example,2025-03-19,High,"arbitration, amendment, warranty",1431,true,false,Relevant
+DOC-0163,Financial Record,thomas.patel@meridian-legal.example,david.choudhary@apex-holdings.example,2026-03-31,Medium,"audit, damages, escrow",3311,true,false,Relevant
+DOC-0164,Contract,sophia.sharma@lexcorp-synth.example,priya.bose@audit-group.example,2024-08-20,High,"covenant, non-disclosure, warranty",1225,false,false,Not Relevant
+DOC-0165,Financial Record,karthik.kapoor@court-clerk.example,shreya.patel@veritas-counsel.example,2024-03-11,Medium,"statement, audit, damages",2001,true,false,Relevant
+DOC-0166,Email,david.mercer@apex-holdings.example,daniel.reddy62@audit-group.example,2025-06-26,Low,"escalation, privileged, compliance",3556,true,false,Relevant
+DOC-0167,Contract,ananya.sterling@apex-holdings.example,claire.iyer@audit-group.example,2024-02-19,Low,"warranty, breach, arbitration",4738,true,false,Relevant
+DOC-0168,Evidence,david.sinha@compliance-office.example,daniel.verma10@lexcorp-synth.example,2025-07-09,Low,"artifact, record, transcript",3057,true,false,Relevant
+DOC-0169,Evidence,hannah.sterling20@compliance-office.example,daniel.choudhary@lexcorp-synth.example,2026-10-12,Low,"record, exhibit, verification",3034,true,false,Relevant
+DOC-0170,Evidence,sophia.iyer78@meridian-legal.example,meera.iyer51@meridian-legal.example,2025-10-15,High,"artifact, transcript, record",1126,true,false,Relevant
+DOC-0171,Legal Notice,shreya.menon16@meridian-legal.example,hannah.chen@lexcorp-synth.example,2025-03-01,Medium,"citation, default, infringement",164,true,false,Relevant
+DOC-0172,Contract,maya.menon76@meridian-legal.example,hannah.brooks@audit-group.example,2025-10-22,High,"arbitration, warranty, covenant",3657,true,false,Relevant
+DOC-0173,Financial Record,marcus.menon@meridian-legal.example,marcus.patel63@veritas-counsel.example,2025-05-19,Medium,"damages, reconciliation, invoice",1796,false,false,Not Relevant
+DOC-0174,Contract,maya.reddy@compliance-office.example,arjun.nair@veritas-counsel.example,2025-04-27,High,"consideration, liability, non-disclosure",4767,true,false,Relevant
+DOC-0175,Legal Notice,kavya.iyer15@compliance-office.example,thomas.nair@court-clerk.example,2026-05-28,Low,"cease-and-desist, compliance, infringement",3167,true,false,Relevant
+DOC-0176,Financial Record,elena.sinha@lexcorp-synth.example,lucas.sharma58@apex-holdings.example,2026-11-09,Low,"escrow, ledger, payroll",1222,true,false,Relevant
+DOC-0177,Email,maya.reddy@apex-holdings.example,aditya.desai@apex-holdings.example,2025-08-20,Low,"counsel, review, follow-up",4583,false,true,Not Relevant
+DOC-0178,Financial Record,david.hayes38@court-clerk.example,aditya.mercer64@meridian-legal.example,2024-01-02,High,"ledger, escrow, disbursement",2300,false,false,Not Relevant
+DOC-0179,Contract,nikhil.nair43@court-clerk.example,maya.kapoor@apex-holdings.example,2025-05-27,Low,"termination, amendment, warranty",431,false,false,Not Relevant
+DOC-0180,Contract,maya.kapoor@lexcorp-synth.example,thomas.vance91@apex-holdings.example,2024-09-15,High,"liability, covenant, consideration",4550,true,false,Relevant
+DOC-0181,Email,arjun.sharma@compliance-office.example,claire.mercer86@veritas-counsel.example,2024-02-19,Low,"compliance, escalation, negotiation",4908,false,true,Not Relevant
+DOC-0182,Legal Notice,shreya.menon@court-clerk.example,divya.bose@compliance-office.example,2025-05-27,High,"statutory, violation, remedy",3008,true,false,Relevant
+DOC-0183,Legal Notice,siddharth.brooks@lexcorp-synth.example,arjun.reddy@meridian-legal.example,2024-03-15,Low,"remedy, citation, demand",2055,true,false,Relevant
+DOC-0184,Legal Notice,daniel.bennett14@compliance-office.example,daniel.rao@audit-group.example,2026-11-02,High,"demand, compliance, statutory",2855,true,false,Relevant
+DOC-0185,Email,thomas.grant@lexcorp-synth.example,claire.iyer@meridian-legal.example,2025-12-01,Medium,"draft, settlement, negotiation",277,true,false,Relevant
+DOC-0186,Contract,david.mercer@compliance-office.example,david.choudhary53@lexcorp-synth.example,2024-08-10,High,"breach, non-disclosure, covenant",1407,true,false,Relevant
+DOC-0187,Court Filing,thomas.vance@audit-group.example,marcus.brooks84@veritas-counsel.example,2024-10-26,Low,"deposition, affidavit, stipulation",1925,true,false,Relevant
+DOC-0188,Financial Record,david.iyer@veritas-counsel.example,divya.brooks@pacific-partners.example,2026-11-19,Medium,"reconciliation, valuation, statement",4538,false,false,Not Relevant
+DOC-0189,Contract,vikram.patel@veritas-counsel.example,aditya.chen76@compliance-office.example,2024-04-10,Medium,"amendment, liability, breach",4360,true,false,Relevant
+DOC-0190,Evidence,shreya.desai@veritas-counsel.example,sophia.menon@meridian-legal.example,2025-02-09,Medium,"exhibit, timestamp, artifact",4094,true,false,Relevant
+DOC-0191,Email,david.hayes@audit-group.example,maya.patel@apex-holdings.example,2026-03-11,Low,"counsel, escalation, compliance",3791,false,false,Not Relevant
+DOC-0192,Financial Record,siddharth.patel62@compliance-office.example,thomas.rao@lexcorp-synth.example,2024-03-19,High,"damages, ledger, escrow",2451,true,false,Relevant
+DOC-0193,Evidence,meera.nair@court-clerk.example,priya.choudhary@pacific-partners.example,2026-10-21,Medium,"artifact, forensic, corroboration",1311,true,false,Relevant
+DOC-0194,Financial Record,rachel.sterling11@court-clerk.example,arjun.patel@court-clerk.example,2024-04-04,Low,"reconciliation, damages, statement",628,true,false,Relevant
+DOC-0195,Contract,rohan.sharma81@compliance-office.example,marcus.vance@meridian-legal.example,2025-05-14,Medium,"liability, amendment, consideration",2922,true,false,Relevant
+DOC-0196,Financial Record,daniel.nair@meridian-legal.example,arjun.verma@court-clerk.example,2025-09-05,Low,"reconciliation, valuation, escrow",4717,false,false,Not Relevant
+DOC-0197,Court Filing,divya.sinha@pacific-partners.example,siddharth.choudhary@pacific-partners.example,2026-11-19,Medium,"deposition, docket, motion",1271,true,false,Relevant
+DOC-0198,Court Filing,thomas.sharma@apex-holdings.example,aditya.choudhary17@apex-holdings.example,2024-02-09,High,"jurisdiction, motion, stipulation",2624,true,false,Relevant
+DOC-0199,Financial Record,maya.reddy70@pacific-partners.example,aditya.reddy@veritas-counsel.example,2026-05-29,Medium,"damages, ledger, reconciliation",4484,false,false,Not Relevant
+DOC-0200,Court Filing,thomas.reddy70@compliance-office.example,maya.morgan@meridian-legal.example,2024-10-30,Medium,"deposition, plaintiff, affidavit",4741,true,false,Relevant
+DOC-0201,Contract,elena.menon67@lexcorp-synth.example,elena.verma67@lexcorp-synth.example,2025-12-22,Medium,"consideration, arbitration, non-disclosure",1844,true,false,Relevant
+DOC-0202,Email,divya.sharma@meridian-legal.example,sophia.nair@lexcorp-synth.example,2024-07-01,Low,"review, settlement, counsel",4268,false,false,Not Relevant
+DOC-0203,Email,rohan.morgan@veritas-counsel.example,marcus.nair@compliance-office.example,2024-12-27,High,"draft, privileged, settlement",609,false,false,Not Relevant
+DOC-0204,Contract,vikram.brooks28@compliance-office.example,kavya.patel@lexcorp-synth.example,2024-11-28,Medium,"liability, non-disclosure, termination",3574,true,false,Relevant
+DOC-0205,Financial Record,maya.sterling63@audit-group.example,arjun.verma@compliance-office.example,2026-01-30,High,"payroll, ledger, invoice",3764,true,false,Relevant
+DOC-0206,Court Filing,karthik.menon@compliance-office.example,vikram.iyer@pacific-partners.example,2025-07-18,High,"stipulation, affidavit, defendant",1734,true,false,Relevant
+DOC-0207,Evidence,david.choudhary@court-clerk.example,thomas.mercer@pacific-partners.example,2024-12-08,Medium,"timestamp, record, transcript",1164,true,false,Relevant
+DOC-0208,Legal Notice,claire.chen@veritas-counsel.example,meera.iyer@court-clerk.example,2025-02-24,High,"cease-and-desist, demand, compliance",284,true,false,Relevant
+DOC-0209,Legal Notice,rachel.foster@lexcorp-synth.example,daniel.iyer59@court-clerk.example,2024-10-23,Medium,"default, infringement, cease-and-desist",3802,true,false,Relevant
+DOC-0210,Evidence,meera.brooks@meridian-legal.example,shreya.reddy@veritas-counsel.example,2025-10-01,High,"corroboration, artifact, forensic",933,true,false,Relevant
+DOC-0211,Email,daniel.bennett@court-clerk.example,maya.foster@court-clerk.example,2024-12-29,Medium,"follow-up, escalation, negotiation",4799,false,false,Not Relevant
+DOC-0212,Court Filing,siddharth.reddy36@meridian-legal.example,rachel.morgan@compliance-office.example,2025-09-05,Medium,"docket, jurisdiction, defendant",3805,true,false,Relevant
+DOC-0213,Evidence,priya.morgan@lexcorp-synth.example,ananya.hayes@lexcorp-synth.example,2025-09-15,Low,"witness, chain-of-custody, transcript",4980,true,false,Relevant
+DOC-0214,Financial Record,maya.kapoor@pacific-partners.example,maya.verma@compliance-office.example,2026-06-30,Medium,"disbursement, escrow, valuation",3758,true,false,Relevant
+DOC-0215,Evidence,rachel.patel@pacific-partners.example,meera.kapoor@lexcorp-synth.example,2026-09-02,Low,"record, forensic, verification",1915,true,false,Relevant
+DOC-0216,Financial Record,divya.sharma17@apex-holdings.example,shreya.verma@veritas-counsel.example,2024-11-16,High,"damages, valuation, ledger",2512,true,false,Relevant
+DOC-0217,Legal Notice,karthik.rao@apex-holdings.example,kavya.sharma77@court-clerk.example,2024-03-03,High,"remedy, violation, default",3499,false,false,Relevant
+DOC-0218,Email,daniel.patel49@lexcorp-synth.example,sophia.hayes@court-clerk.example,2026-06-19,High,"follow-up, draft, negotiation",2068,false,false,Not Relevant
+DOC-0219,Court Filing,rohan.grant@court-clerk.example,divya.foster@pacific-partners.example,2025-05-15,High,"motion, jurisdiction, affidavit",165,true,false,Relevant
+DOC-0220,Financial Record,maya.brooks44@audit-group.example,hannah.sharma38@pacific-partners.example,2025-07-22,High,"valuation, escrow, damages",694,true,false,Relevant
+DOC-0221,Court Filing,nikhil.sinha94@apex-holdings.example,sophia.sharma@audit-group.example,2025-06-03,Medium,"docket, subpoena, deposition",215,true,false,Relevant
+DOC-0222,Legal Notice,sophia.choudhary@lexcorp-synth.example,kavya.foster17@lexcorp-synth.example,2024-10-10,High,"demand, citation, cure-period",4943,false,false,Relevant
+DOC-0223,Email,daniel.nair77@pacific-partners.example,rachel.chen29@lexcorp-synth.example,2025-10-25,High,"negotiation, settlement, privileged",572,false,true,Not Relevant
+DOC-0224,Contract,rohan.desai@compliance-office.example,maya.hayes@meridian-legal.example,2026-07-27,Medium,"liability, indemnity, amendment",1874,true,false,Relevant
+DOC-0225,Evidence,shreya.rao58@pacific-partners.example,david.sinha@compliance-office.example,2026-10-30,Low,"corroboration, exhibit, verification",4201,true,false,Relevant
+DOC-0226,Financial Record,thomas.chen21@compliance-office.example,maya.mercer@pacific-partners.example,2025-02-14,High,"valuation, ledger, disbursement",1899,true,false,Relevant
+DOC-0227,Evidence,siddharth.sinha39@compliance-office.example,maya.sharma77@lexcorp-synth.example,2024-10-11,High,"forensic, timestamp, corroboration",1939,true,false,Relevant
+DOC-0228,Legal Notice,divya.bose66@audit-group.example,elena.hayes12@lexcorp-synth.example,2025-10-26,Medium,"infringement, default, statutory",4003,true,false,Relevant
+DOC-0229,Court Filing,aditya.choudhary@meridian-legal.example,nikhil.bose@court-clerk.example,2025-08-15,High,"plaintiff, deposition, docket",2219,true,false,Relevant
+DOC-0230,Court Filing,arjun.choudhary43@meridian-legal.example,arjun.kapoor@compliance-office.example,2024-12-01,High,"subpoena, docket, affidavit",4830,true,false,Relevant
+DOC-0231,Legal Notice,marcus.iyer@lexcorp-synth.example,maya.verma@apex-holdings.example,2025-07-01,High,"infringement, statutory, default",1348,false,false,Relevant
+DOC-0232,Financial Record,hannah.sharma@pacific-partners.example,marcus.kapoor@pacific-partners.example,2025-01-28,Low,"ledger, payroll, valuation",3466,true,false,Relevant
+DOC-0233,Court Filing,marcus.foster17@audit-group.example,vikram.verma@compliance-office.example,2025-02-27,Medium,"affidavit, plaintiff, defendant",3866,true,false,Relevant
+DOC-0234,Email,meera.kulkarni@veritas-counsel.example,sophia.brooks@pacific-partners.example,2026-03-02,Medium,"escalation, follow-up, counsel",4229,true,false,Relevant
+DOC-0235,Court Filing,marcus.sinha54@veritas-counsel.example,karthik.sterling@court-clerk.example,2025-11-05,Medium,"defendant, docket, stipulation",2028,true,false,Relevant
+DOC-0236,Email,vikram.iyer@court-clerk.example,thomas.morgan91@meridian-legal.example,2024-06-30,Low,"settlement, review, privileged",2612,false,false,Not Relevant
+DOC-0237,Contract,sophia.nair@compliance-office.example,sophia.reddy@compliance-office.example,2025-02-06,High,"indemnity, covenant, consideration",2760,true,false,Relevant
+DOC-0238,Legal Notice,ananya.kulkarni@pacific-partners.example,claire.verma62@lexcorp-synth.example,2024-02-24,Medium,"statutory, remedy, cure-period",430,false,false,Relevant
+DOC-0239,Email,rohan.desai@meridian-legal.example,karthik.menon56@lexcorp-synth.example,2025-03-25,Low,"settlement, directive, review",1744,false,false,Not Relevant
+DOC-0240,Evidence,daniel.kulkarni22@meridian-legal.example,elena.morgan87@compliance-office.example,2024-09-27,High,"corroboration, timestamp, exhibit",4034,true,false,Relevant
+DOC-0241,Contract,nikhil.patel98@meridian-legal.example,aditya.kulkarni@veritas-counsel.example,2023-12-03,High,"liability, indemnity, termination",4694,true,false,Relevant
+DOC-0242,Email,divya.desai@audit-group.example,elena.grant@lexcorp-synth.example,2026-08-16,Medium,"directive, follow-up, compliance",2770,true,true,Not Relevant
+DOC-0243,Email,daniel.desai@lexcorp-synth.example,hannah.menon@pacific-partners.example,2025-11-28,Low,"privileged, directive, follow-up",133,true,true,Not Relevant
+DOC-0244,Evidence,siddharth.kulkarni@audit-group.example,marcus.hayes@audit-group.example,2025-06-07,Medium,"witness, artifact, transcript",4214,true,false,Relevant
+DOC-0245,Court Filing,sophia.morgan@veritas-counsel.example,aditya.mercer@compliance-office.example,2026-08-14,Medium,"docket, jurisdiction, motion",1314,true,false,Relevant
+DOC-0246,Financial Record,arjun.choudhary@court-clerk.example,daniel.desai@apex-holdings.example,2026-09-30,Low,"damages, ledger, statement",87,false,false,Not Relevant
+DOC-0247,Court Filing,divya.chen70@meridian-legal.example,hannah.sterling84@lexcorp-synth.example,2025-10-27,Medium,"subpoena, docket, deposition",4702,true,false,Relevant
+DOC-0248,Financial Record,daniel.sinha@pacific-partners.example,arjun.morgan19@pacific-partners.example,2024-04-06,Medium,"audit, escrow, ledger",2817,false,false,Not Relevant
+DOC-0249,Email,marcus.vance@audit-group.example,rohan.hayes@compliance-office.example,2024-07-15,Low,"privileged, directive, draft",889,true,false,Relevant
+DOC-0250,Court Filing,sophia.desai@apex-holdings.example,priya.kapoor@veritas-counsel.example,2026-05-27,Medium,"motion, deposition, jurisdiction",3129,true,false,Relevant

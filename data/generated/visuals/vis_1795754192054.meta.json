@@ -1,0 +1,14 @@
+{
+  "id": "vis_1795754192054",
+  "filename": "vis_1795754192054.jpg",
+  "prompt": "tiger",
+  "theme": "neural-network",
+  "aspectRatio": "16:9",
+  "palette": "cobalt-violet",
+  "createdAt": "2026-11-27T04:36:32.054Z",
+  "width": 1280,
+  "height": 720,
+  "seedUsed": 2026,
+  "source": "generated-ai",
+  "engine": "Pollinations.ai (flux)"
+}

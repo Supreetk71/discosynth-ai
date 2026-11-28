@@ -1,0 +1,6 @@
+{
+  "name": "DiscoSynth AI",
+  "description": "Synthetic Legal Metadata Generation, Rule-Based Document Relevance Classification, Analytics, and Interactive Academic Project Documentation for SRM University-AP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

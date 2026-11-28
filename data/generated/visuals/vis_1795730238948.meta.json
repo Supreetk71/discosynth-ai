@@ -1,0 +1,14 @@
+{
+  "id": "vis_1795730238948",
+  "filename": "vis_1795730238948.jpg",
+  "prompt": "horse",
+  "theme": "neural-network",
+  "aspectRatio": "16:9",
+  "palette": "cobalt-violet",
+  "createdAt": "2026-11-26T21:57:18.948Z",
+  "width": 1280,
+  "height": 720,
+  "seedUsed": 2026,
+  "source": "generated-ai",
+  "engine": "Pollinations.ai (flux)"
+}
